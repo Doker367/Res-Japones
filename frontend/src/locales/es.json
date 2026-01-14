@@ -1,0 +1,142 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "menu": "Menú",
+    "omakase": "Omakase",
+    "about": "Tradición",
+    "location": "Ubicación",
+    "reviews": "Reseñas",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "welcome": "Bienvenidos",
+    "title": "Arte Culinario Japonés",
+    "subtitle": "Una experiencia gastronómica auténtica en el corazón de la ciudad",
+    "cta": "Descubrir el Menú",
+    "reserve": "Reservar Mesa"
+  },
+  "menu": {
+    "title": "Nuestro Menú",
+    "subtitle": "Una selección curada de sabores tradicionales y modernos, preparados con maestría",
+    "searchPlaceholder": "Buscar platillo (ej. Ramen, Otoro)...",
+    "categories": {
+      "all": "Todos",
+      "sushi": "Sushi",
+      "sashimi": "Sashimi",
+      "tempura": "Tempura",
+      "ramen": "Ramen",
+      "yakitori": "Yakitori",
+      "donburi": "Donburi",
+      "appetizers": "Entrantes",
+      "desserts": "Postres",
+      "drinks": "Bebidas",
+      "omakase": "Omakase"
+    },
+    "sort": {
+      "recommended": "Recomendados",
+      "price_asc": "Menor Precio",
+      "price_desc": "Mayor Precio",
+      "rating": "Mejor Valorados"
+    },
+    "filters": {
+      "chefSpecial": "Especiales del Chef",
+      "spicy": "Picante"
+    },
+    "showMore": "Ver más platillos",
+    "showLess": "Ver menos",
+    "rating": "Calificación",
+    "ingredients": "Ingredientes",
+    "allergens": "Alérgenos",
+    "noResults": "No se encontraron platillos",
+    "error": "Error al cargar el menú",
+    "retry": "Reintentar",
+    "viewFullMenu": "Ver Carta Completa",
+    "backToHome": "Volver al Inicio"
+  },
+  "omakase": {
+    "title": "Experiencia Premium del Chef",
+    "description": "significa \"confío en ti\". Una experiencia culinaria de 12 tiempos donde nuestro chef selecciona personalmente los ingredientes más frescos y exquisitos de la temporada.",
+    "story": "Cada plato es una manifestación del arte japonés, preparado con técnicas tradicionales transmitidas de generación en generación. Una sinfonía de sabores que narra la historia de nuestra cocina.",
+    "reserve": "Reservar Omakase",
+    "priceFrom": "Desde",
+    "perPerson": "por persona",
+    "advanceBooking": "Reserva con 48h de anticipación",
+    "dailyRecommendation": "Recomendación del día",
+    "premiumSelection": "Premium Selection"
+  },
+  "tradition": {
+    "title": "Nuestra Tradición",
+    "subtitle": "Más de 30 años de excelencia culinaria",
+    "intro": "Fundado por el Maestro",
+    "description": "匠 (Takumi), nuestro restaurante lleva más de tres décadas perfeccionando el arte del sushi y la cocina japonesa tradicional.",
+    "philosophy1": "Cada técnica, cada corte, cada presentación es un homenaje a los maestros que nos precedieron. La filosofía",
+    "wabiSabi": "侘寂 (Wabi-Sabi)",
+    "philosophy2": "guía nuestra cocina: encontrar la belleza en la imperfección, honrar lo efímero, respetar lo auténtico.",
+    "philosophy3": "En nuestro espacio, el silencio habla tanto como los sabores. El concepto japonés de",
+    "ma": "間 (Ma)",
+    "philosophy4": "- el espacio vacío - nos recuerda que en la quietud encontramos la verdadera experiencia.",
+    "stats": {
+      "years": "Años de Tradición",
+      "masters": "Maestros Certificados",
+      "philosophy": "Filosofía Wabi-Sabi"
+    }
+  },
+  "location": {
+    "title": "Encuéntranos",
+    "subtitle": "Te esperamos en el corazón de la ciudad",
+    "address": "Dirección",
+    "addressLine1": "Av. Reforma 123",
+    "addressLine2": "Col. Centro, Ciudad de México",
+    "addressLine3": "CP 06000",
+    "hours": "Horarios",
+    "tuesdaySunday": "Martes - Domingo:",
+    "lunch": "Comida: 12:00 PM - 3:00 PM",
+    "dinner": "Cena: 6:00 PM - 10:00 PM",
+    "monday": "Lunes:",
+    "closed": "Cerrado",
+    "contact": "Contacto",
+    "phone": "Teléfono",
+    "phoneNumber": "+52 (55) 1234-5678",
+    "email": "Email",
+    "emailAddress": "reservas@sushisamurai.mx",
+    "directions": "Cómo llegar"
+  },
+  "reviews": {
+    "title": "Lo Que Dicen Nuestros Invitados",
+    "subtitle": "Experiencias compartidas por nuestra comunidad",
+    "writeReview": "Escribir Reseña",
+    "allReviews": "Todas las Reseñas",
+    "loading": "Cargando reseñas..."
+  },
+  "contact": {
+    "title": "Hablemos",
+    "titleHighlight": "Contáctanos",
+    "subtitle": "Estamos aquí para hacer tu experiencia inolvidable",
+    "name": "Nombre",
+    "email": "Correo Electrónico",
+    "phone": "Teléfono",
+    "message": "Mensaje",
+    "messagePlaceholder": "Cuéntanos sobre tu reserva o consulta...",
+    "send": "Enviar Mensaje",
+    "sending": "Enviando...",
+    "required": "*",
+    "optional": "(Opcional)",
+    "success": "¡Mensaje enviado con éxito! Nos pondremos en contacto pronto.",
+    "error": "Error al enviar el mensaje. Por favor intente nuevamente."
+  },
+  "footer": {
+    "rights": "Todos los derechos reservados",
+    "followUs": "Síguenos",
+    "newsletter": "Boletín",
+    "subscribe": "Suscríbete a nuestro boletín para recibir ofertas especiales"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "close": "Cerrar",
+    "open": "Abrir",
+    "readMore": "Leer más",
+    "showLess": "Mostrar menos"
+  }
+}

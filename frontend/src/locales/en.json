@@ -1,0 +1,142 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "omakase": "Omakase",
+    "about": "Tradition",
+    "location": "Location",
+    "reviews": "Reviews",
+    "contact": "Contact"
+  },
+  "hero": {
+    "welcome": "Welcome",
+    "title": "Japanese Culinary Art",
+    "subtitle": "An authentic gastronomic experience in the heart of the city",
+    "cta": "Discover Menu",
+    "reserve": "Reserve Table"
+  },
+  "menu": {
+    "title": "Our Menu",
+    "subtitle": "A curated selection of traditional and modern flavors, prepared with mastery",
+    "searchPlaceholder": "Search dish (e.g. Ramen, Otoro)...",
+    "categories": {
+      "all": "All",
+      "sushi": "Sushi",
+      "sashimi": "Sashimi",
+      "tempura": "Tempura",
+      "ramen": "Ramen",
+      "yakitori": "Yakitori",
+      "donburi": "Donburi",
+      "appetizers": "Appetizers",
+      "desserts": "Desserts",
+      "drinks": "Drinks",
+      "omakase": "Omakase"
+    },
+    "sort": {
+      "recommended": "Recommended",
+      "price_asc": "Lowest Price",
+      "price_desc": "Highest Price",
+      "rating": "Highest Rated"
+    },
+    "filters": {
+      "chefSpecial": "Chef's Specials",
+      "spicy": "Spicy"
+    },
+    "showMore": "Show more dishes",
+    "showLess": "Show less",
+    "rating": "Rating",
+    "ingredients": "Ingredients",
+    "allergens": "Allergens",
+    "noResults": "No dishes found",
+    "error": "Error loading menu",
+    "retry": "Retry",
+    "viewFullMenu": "View Full Menu",
+    "backToHome": "Back to Home"
+  },
+  "omakase": {
+    "title": "Chef's Premium Experience",
+    "description": "means \"I trust you\". A 12-course culinary experience where our chef personally selects the freshest and most exquisite seasonal ingredients.",
+    "story": "Each dish is a manifestation of Japanese art, prepared with traditional techniques passed down from generation to generation. A symphony of flavors that tells the story of our cuisine.",
+    "reserve": "Reserve Omakase",
+    "priceFrom": "From",
+    "perPerson": "per person",
+    "advanceBooking": "Reserve 48h in advance",
+    "dailyRecommendation": "Daily recommendation",
+    "premiumSelection": "Premium Selection"
+  },
+  "tradition": {
+    "title": "Our Tradition",
+    "subtitle": "Over 30 years of culinary excellence",
+    "intro": "Founded by Master",
+    "description": "匠 (Takumi), our restaurant has spent over three decades perfecting the art of sushi and traditional Japanese cuisine.",
+    "philosophy1": "Every technique, every cut, every presentation is a tribute to the masters who came before us. The philosophy of",
+    "wabiSabi": "侘寂 (Wabi-Sabi)",
+    "philosophy2": "guides our cuisine: finding beauty in imperfection, honoring the ephemeral, respecting the authentic.",
+    "philosophy3": "In our space, silence speaks as loudly as flavors. The Japanese concept of",
+    "ma": "間 (Ma)",
+    "philosophy4": "- empty space - reminds us that in stillness we find the true experience.",
+    "stats": {
+      "years": "Years of Tradition",
+      "masters": "Certified Masters",
+      "philosophy": "Wabi-Sabi Philosophy"
+    }
+  },
+  "location": {
+    "title": "Find Us",
+    "subtitle": "We await you in the heart of the city",
+    "address": "Address",
+    "addressLine1": "Av. Reforma 123",
+    "addressLine2": "Col. Centro, Mexico City",
+    "addressLine3": "ZIP 06000",
+    "hours": "Hours",
+    "tuesdaySunday": "Tuesday - Sunday:",
+    "lunch": "Lunch: 12:00 PM - 3:00 PM",
+    "dinner": "Dinner: 6:00 PM - 10:00 PM",
+    "monday": "Monday:",
+    "closed": "Closed",
+    "contact": "Contact",
+    "phone": "Phone",
+    "phoneNumber": "+52 (55) 1234-5678",
+    "email": "Email",
+    "emailAddress": "reservations@sushisamurai.mx",
+    "directions": "Directions"
+  },
+  "reviews": {
+    "title": "What Our Guests Say",
+    "subtitle": "Experiences shared by our community",
+    "writeReview": "Write Review",
+    "allReviews": "All Reviews",
+    "loading": "Loading reviews..."
+  },
+  "contact": {
+    "title": "Let's Talk",
+    "titleHighlight": "Contact Us",
+    "subtitle": "We are here to make your experience unforgettable",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "message": "Message",
+    "messagePlaceholder": "Tell us about your reservation or inquiry...",
+    "send": "Send Message",
+    "sending": "Sending...",
+    "required": "*",
+    "optional": "(Optional)",
+    "success": "Message sent successfully! We'll be in touch soon.",
+    "error": "Error sending message. Please try again."
+  },
+  "footer": {
+    "rights": "All rights reserved",
+    "followUs": "Follow Us",
+    "newsletter": "Newsletter",
+    "subscribe": "Subscribe to our newsletter to receive special offers"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "close": "Close",
+    "open": "Open",
+    "readMore": "Read more",
+    "showLess": "Show less"
+  }
+}

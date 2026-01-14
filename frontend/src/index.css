@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700;900&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: rgba(245, 245, 245, 0.1);
+  }
+
+  body {
+    @apply bg-black-deep text-ivory font-sans;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .kanji-decoration {
+    font-family: 'Noto Serif JP', serif;
+    font-weight: 900;
+    opacity: 0.05;
+    user-select: none;
+    pointer-events: none;
+  }
+
+  .glassmorphism {
+    background: rgba(245, 245, 245, 0.05);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(245, 245, 245, 0.1);
+  }
+
+  .text-gradient {
+    background: linear-gradient(135deg, #f5f5f5 0%, #c1121f 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .katana-slash {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .katana-slash::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(193, 18, 31, 0.4), transparent);
+    transition: left 0.5s ease;
+  }
+
+  .katana-slash:hover::before {
+    left: 100%;
+  }
+
+  /* Selection color */
+  ::selection {
+    background-color: rgba(193, 18, 31, 0.3);
+    color: #f5f5f5;
+  }
+
+  ::-moz-selection {
+    background-color: rgba(193, 18, 31, 0.3);
+    color: #f5f5f5;
+  }
+
+  /* Scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0b0b0b;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #c1121f;
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #d4151f;
+  }
+}
+
+/* Custom patterns for backgrounds */
+.pattern-seigaiha {
+  background-image:
+    radial-gradient(circle at 0% 50%, rgba(193, 18, 31, 0.03) 0%, transparent 50%),
+    radial-gradient(circle at 100% 50%, rgba(193, 18, 31, 0.03) 0%, transparent 50%);
+  background-size: 80px 40px;
+}
+
+.pattern-asanoha {
+  background-image:
+    repeating-linear-gradient(45deg, transparent, transparent 10px, rgba(193, 18, 31, 0.02) 10px, rgba(193, 18, 31, 0.02) 20px),
+    repeating-linear-gradient(-45deg, transparent, transparent 10px, rgba(193, 18, 31, 0.02) 10px, rgba(193, 18, 31, 0.02) 20px);
+}
