@@ -1,0 +1,64 @@
+# Dependencias de Node
+node_modules
+npm-debug.log
+yarn-error.log
+yarn.lock
+
+# Variables de entorno
+.env
+.env.local
+.env.*.local
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# Build anterior
+dist
+build
+
+# Logs
+logs
+*.log
+
+# Testing
+coverage
+.nyc_output
+__tests__
+*.test.js
+*.test.jsx
+*.spec.js
+*.spec.jsx
+
+# Archivos temporales
+tmp
+temp
+*.tmp
+
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Docker
+Dockerfile
+docker-compose*.yml
+.dockerignore
+
+# Documentación
+README.md
+*.md
+docs/
+
+# Configuración de desarrollo
+.eslintrc.*
+.prettierrc
+.editorconfig
+vite.config.js.timestamp-*
