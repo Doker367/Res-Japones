@@ -2,6 +2,9 @@
 # Etapa 1: Construcción
 FROM node:20-alpine AS builder
 
+#linea para instalar wget
+RUN apk add --no-cache wget
+
 WORKDIR /app
 
 # Copiar archivos de dependencias
@@ -12,9 +15,17 @@ RUN npm install
 
 # Copiar el resto del código
 COPY . .
-
 # Construir la aplicación
-RUN npm run build
+#RUN npm run build
+
+####
+
+# Construir la aplicacion usando la variable de entorno
+ARG VITE_API_URL
+RUN VITE_API_URL=$VITE_API_URL npm run build
+RUN ls -la /app
+####
+
 
 # Etapa 2: Producción con Nginx
 FROM nginx:alpine

@@ -11,12 +11,31 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 // Middleware
+const allowedOrigins = [
+    process.env.FRONTEND_URL,
+    'http://localhost:5173',
+    'http://192.168.100.132'
+    // Agrega aquí la URL de producción o cualquier otro origen que necesites
+].filter(Boolean);
+
 app.use(cors({
-    origin: process.env.FRONTEND_URL || 'http://localhost:5173',
+    origin: function (origin, callback) {
+        if (!origin || allowedOrigins.indexOf(origin) !== -1) {
+            callback(null, true);
+        } else {
+            callback(new Error('La política de CORS no permite acceso desde este origen.'));
+        }
+    },
     credentials: true
 }));
-app.use(express.json());
-app.use(express.urlencoded({ extended: true }));
+
+
+// Logger para depuración
+app.use((req, res, next) => {
+    console.log(`[Request Logger] Method: ${req.method}, Path: ${req.originalUrl}`);
+    next();
+});
+
 
 // Routes
 app.use('/api/contact', contactRoutes);
