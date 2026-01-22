@@ -20,7 +20,7 @@ const HeroSection = () => {
                     playsInline
                     className="absolute top-1/2 left-1/2 min-w-full min-h-full w-auto h-auto -translate-x-1/2 -translate-y-1/2 object-cover"
                 >
-                    <source src="/img/menu/videoHover.mp4" type="video/mp4" />
+                    <source src={import.meta.env.BASE_URL + "img/menu/videoHover.mp4"} type="video/mp4" />
                 </video>
                 
                 {/* Dark overlay para mejorar legibilidad */}

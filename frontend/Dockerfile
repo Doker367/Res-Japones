@@ -23,7 +23,6 @@ COPY . .
 # Construir la aplicacion usando la variable de entorno
 ARG VITE_API_URL
 RUN VITE_API_URL=$VITE_API_URL npm run build
-RUN ls -la /app
 ####
 
 
